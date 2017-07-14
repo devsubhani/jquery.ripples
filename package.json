@@ -12,8 +12,8 @@
     "effect"
   ],
   "scripts": {
-    "build": "rollup -c build/rollup.config.js",
-    "build-min": "rollup -c build/rollup.config-min.js",
+    "build": "node init && rollup -c build/rollup.config.js",
+    "build-min": "node init && rollup -c build/rollup.config-min.js",
     "version": "npm run build && npm run build-min && git add -A dist",
     "postversion": "git push && git push --tags"
   },
